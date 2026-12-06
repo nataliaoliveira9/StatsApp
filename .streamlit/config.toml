@@ -1,0 +1,25 @@
+
+[theme]
+base = "light"
+primaryColor = "#238B80"
+backgroundColor = "#F5F8F6"
+secondaryBackgroundColor = "#EAF1ED"
+textColor = "#193B39"
+font = "Quicksand:https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
+
+[theme.light]
+primaryColor = "#238B80"
+backgroundColor = "#F5F8F6"
+secondaryBackgroundColor = "#EAF1ED"
+textColor = "#193B39"
+font = "Quicksand:https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
+
+[theme.dark]
+primaryColor = "#65C6B5"
+backgroundColor = "#101E20"
+secondaryBackgroundColor = "#1B3030"
+textColor = "#E5F0EC"
+font = "Quicksand:https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
+
+[server]
+headless = true
